@@ -34,7 +34,7 @@ Ensuite, aller dans le dossier "api" et ouvrir le fichier "core.py", modifier :
 ## Utilisation de l'API
 
 - Installer les requirements avec pip install -r requirements.txt
-- Lancer avec `python -m uvicorn main:app --reload`
+- Lancer avec `python -m uvicorn api.main:app --reload`
 
 ## Améliorations à faire
 
